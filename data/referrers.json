@@ -1,4 +1,10 @@
 {
-  "date": "2026-12-03",
-  "referrers": []
+  "date": "2026-12-04",
+  "referrers": [
+    {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
+    }
+  ]
 }
