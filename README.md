@@ -1,14 +1,14 @@
 # TeamHub FTC usage history
 
 Saved daily from GitHub by `.github/workflows/traffic-history.yml` (GitHub itself only keeps views and downloads for
-14 days). Last updated 2026-12-09. Raw numbers: `data/daily.json`.
+14 days). Last updated 2026-12-10. Raw numbers: `data/daily.json`.
 
 ## Totals
 
 | | |
 |---|---|
 | Stars | 1 |
-| Forks (team copies on GitHub) | 1 |
+| Forks (team copies on GitHub) | 2 |
 | Teams signed up | see [the team list](https://github.com/elikorpus/teamhub-ftc/blob/main/docs/TEAMS.md) |
 | Downloads (git clones) since 2026-09-20 | 1794 |
 | Page views since 2026-09-20 | 280 |
@@ -19,7 +19,7 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 
 | Month | Page views | Downloads | Stars (end) | Forks (end) |
 |---|---|---|---|---|
-| 2026-12 | 15 | 56 | 1 | 1 |
+| 2026-12 | 15 | 56 | 1 | 2 |
 | 2026-11 | 2 | 288 | 1 | 1 |
 | 2026-10 | 263 | 1450 | 1 | 1 |
 | 2026-09 | 0 | 0 |   |   |
@@ -28,6 +28,7 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 
 | Day | Page views | Visitors | Downloads | Downloaders | Stars | Forks |
 |---|---|---|---|---|---|---|
+| 2026-12-10 |   |   |   |   | 1 | 2 |
 | 2026-12-09 |   |   |   |   | 1 | 1 |
 | 2026-12-08 | 2 | 1 | 17 | 9 | 1 | 1 |
 | 2026-12-07 | 1 | 1 | 1 | 1 | 1 | 1 |
@@ -57,7 +58,6 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 | 2026-11-13 | 0 | 0 | 6 | 6 | 1 | 1 |
 | 2026-11-12 | 0 | 0 | 11 | 7 | 1 | 1 |
 | 2026-11-11 | 0 | 0 | 5 | 4 | 1 | 1 |
-| 2026-11-10 | 0 | 0 | 3 | 3 | 1 | 1 |
 
 ## Where visitors came from (last 14 days)
 
@@ -65,8 +65,9 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 |---|---|---|
 | github.com | 3 | 2 |
 
-## Forks (1)
+## Forks (2)
 
 | Copy | Created |
 |---|---|
 | [eli-korpus/collegiate-robotics-teamhub](https://github.com/eli-korpus/collegiate-robotics-teamhub) | 2026-10-05 |
+| [Tundra-Tech-26581/teamhub-ftc](https://github.com/Tundra-Tech-26581/teamhub-ftc) | 2026-12-09 |
