@@ -12,5 +12,12 @@
     "location": "New York, NY, USA",
     "joined": "2026-10-05",
     "issue": 1
+  },
+  {
+    "number": 26581,
+    "name": "Tundra Tech",
+    "location": "Glennallen, AK, USA",
+    "joined": "2026-12-11",
+    "issue": 2
   }
 ]
