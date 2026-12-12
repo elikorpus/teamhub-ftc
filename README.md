@@ -1,7 +1,7 @@
 # TeamHub FTC usage history
 
 Saved daily from GitHub by `.github/workflows/traffic-history.yml` (GitHub itself only keeps views and downloads for
-14 days). Last updated 2026-12-11. Raw numbers: `data/daily.json`.
+14 days). Last updated 2026-12-12. Raw numbers: `data/daily.json`.
 
 ## Totals
 
@@ -10,8 +10,8 @@ Saved daily from GitHub by `.github/workflows/traffic-history.yml` (GitHub itsel
 | Stars | 2 |
 | Forks (team copies on GitHub) | 2 |
 | Teams signed up | see [the team list](https://github.com/elikorpus/teamhub-ftc/blob/main/docs/TEAMS.md) |
-| Downloads (git clones) since 2026-09-20 | 1807 |
-| Page views since 2026-09-20 | 282 |
+| Downloads (git clones) since 2026-09-20 | 1826 |
+| Page views since 2026-09-20 | 283 |
 
 Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily visitors and cloners are unique per day, so they can't be added up into an all-time unique count.
 
@@ -19,7 +19,7 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 
 | Month | Page views | Downloads | Stars (end) | Forks (end) |
 |---|---|---|---|---|
-| 2026-12 | 17 | 69 | 2 | 2 |
+| 2026-12 | 18 | 88 | 2 | 2 |
 | 2026-11 | 2 | 288 | 1 | 1 |
 | 2026-10 | 263 | 1450 | 1 | 1 |
 | 2026-09 | 0 | 0 |   |   |
@@ -28,8 +28,9 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 
 | Day | Page views | Visitors | Downloads | Downloaders | Stars | Forks |
 |---|---|---|---|---|---|---|
-| 2026-12-11 |   |   |   |   | 2 | 2 |
-| 2026-12-10 |   |   |   |   | 1 | 2 |
+| 2026-12-12 |   |   |   |   | 2 | 2 |
+| 2026-12-11 | 0 | 0 | 17 | 11 | 2 | 2 |
+| 2026-12-10 | 1 | 1 | 2 | 2 | 1 | 2 |
 | 2026-12-09 | 2 | 2 | 13 | 10 | 1 | 1 |
 | 2026-12-08 | 2 | 1 | 17 | 9 | 1 | 1 |
 | 2026-12-07 | 1 | 1 | 1 | 1 | 1 | 1 |
@@ -57,7 +58,6 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 | 2026-11-15 | 0 | 0 | 16 | 11 | 1 | 1 |
 | 2026-11-14 | 0 | 0 | 52 | 20 | 1 | 1 |
 | 2026-11-13 | 0 | 0 | 6 | 6 | 1 | 1 |
-| 2026-11-12 | 0 | 0 | 11 | 7 | 1 | 1 |
 
 ## Where visitors came from (last 14 days)
 
