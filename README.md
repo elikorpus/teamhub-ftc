@@ -1,7 +1,7 @@
 # TeamHub FTC usage history
 
 Saved daily from GitHub by `.github/workflows/traffic-history.yml` (GitHub itself only keeps views and downloads for
-14 days). Last updated 2026-12-15. Raw numbers: `data/daily.json`.
+14 days). Last updated 2026-12-16. Raw numbers: `data/daily.json`.
 
 ## Totals
 
@@ -28,6 +28,7 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 
 | Day | Page views | Visitors | Downloads | Downloaders | Stars | Forks |
 |---|---|---|---|---|---|---|
+| 2026-12-16 |   |   |   |   | 2 | 2 |
 | 2026-12-15 |   |   |   |   | 2 | 2 |
 | 2026-12-13 | 0 | 0 | 3 | 3 | 2 | 2 |
 | 2026-12-12 | 0 | 0 | 3 | 3 | 2 | 2 |
@@ -57,7 +58,6 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 | 2026-11-18 | 0 | 0 | 11 | 7 | 1 | 1 |
 | 2026-11-17 | 0 | 0 | 10 | 6 | 1 | 1 |
 | 2026-11-16 | 0 | 0 | 2 | 2 | 1 | 1 |
-| 2026-11-15 | 0 | 0 | 16 | 11 | 1 | 1 |
 
 ## Where visitors came from (last 14 days)
 
