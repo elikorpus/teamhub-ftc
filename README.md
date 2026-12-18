@@ -1,7 +1,7 @@
 # TeamHub FTC usage history
 
 Saved daily from GitHub by `.github/workflows/traffic-history.yml` (GitHub itself only keeps views and downloads for
-14 days). Last updated 2026-12-17. Raw numbers: `data/daily.json`.
+14 days). Last updated 2026-12-18. Raw numbers: `data/daily.json`.
 
 ## Totals
 
@@ -10,8 +10,8 @@ Saved daily from GitHub by `.github/workflows/traffic-history.yml` (GitHub itsel
 | Stars | 2 |
 | Forks (team copies on GitHub) | 2 |
 | Teams signed up | see [the team list](https://github.com/elikorpus/teamhub-ftc/blob/main/docs/TEAMS.md) |
-| Downloads (git clones) since 2026-09-20 | 1838 |
-| Page views since 2026-09-20 | 289 |
+| Downloads (git clones) since 2026-09-20 | 1851 |
+| Page views since 2026-09-20 | 290 |
 
 Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily visitors and cloners are unique per day, so they can't be added up into an all-time unique count.
 
@@ -19,7 +19,7 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 
 | Month | Page views | Downloads | Stars (end) | Forks (end) |
 |---|---|---|---|---|
-| 2026-12 | 24 | 100 | 2 | 2 |
+| 2026-12 | 25 | 113 | 2 | 2 |
 | 2026-11 | 2 | 288 | 1 | 1 |
 | 2026-10 | 263 | 1450 | 1 | 1 |
 | 2026-09 | 0 | 0 |   |   |
@@ -28,7 +28,8 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 
 | Day | Page views | Visitors | Downloads | Downloaders | Stars | Forks |
 |---|---|---|---|---|---|---|
-| 2026-12-17 |   |   |   |   | 2 | 2 |
+| 2026-12-18 |   |   |   |   | 2 | 2 |
+| 2026-12-17 | 1 | 1 | 13 | 8 | 2 | 2 |
 | 2026-12-16 | 2 | 2 | 4 | 2 | 2 | 2 |
 | 2026-12-15 | 3 | 1 | 1 | 1 | 2 | 2 |
 | 2026-12-14 | 1 | 1 | 1 | 1 |   |   |
@@ -57,13 +58,12 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 | 2026-11-21 | 0 | 0 | 13 | 9 | 1 | 1 |
 | 2026-11-20 | 0 | 0 | 13 | 8 | 1 | 1 |
 | 2026-11-19 | 0 | 0 | 4 | 3 | 1 | 1 |
-| 2026-11-18 | 0 | 0 | 11 | 7 | 1 | 1 |
 
 ## Where visitors came from (last 14 days)
 
 | Site | Views | Visitors |
 |---|---|---|
-| github.com | 3 | 2 |
+| github.com | 2 | 2 |
 
 ## Forks (2)
 
