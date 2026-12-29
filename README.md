@@ -1,7 +1,7 @@
 # TeamHub FTC usage history
 
 Saved daily from GitHub by `.github/workflows/traffic-history.yml` (GitHub itself only keeps views and downloads for
-14 days). Last updated 2026-12-28. Raw numbers: `data/daily.json`.
+14 days). Last updated 2026-12-29. Raw numbers: `data/daily.json`.
 
 ## Totals
 
@@ -10,7 +10,7 @@ Saved daily from GitHub by `.github/workflows/traffic-history.yml` (GitHub itsel
 | Stars | 2 |
 | Forks (team copies on GitHub) | 2 |
 | Teams signed up | see [the team list](https://github.com/elikorpus/teamhub-ftc/blob/main/docs/TEAMS.md) |
-| Downloads (git clones) since 2026-09-20 | 2261 |
+| Downloads (git clones) since 2026-09-20 | 2276 |
 | Page views since 2026-09-20 | 291 |
 
 Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily visitors and cloners are unique per day, so they can't be added up into an all-time unique count.
@@ -19,7 +19,7 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 
 | Month | Page views | Downloads | Stars (end) | Forks (end) |
 |---|---|---|---|---|
-| 2026-12 | 26 | 523 | 2 | 2 |
+| 2026-12 | 26 | 538 | 2 | 2 |
 | 2026-11 | 2 | 288 | 1 | 1 |
 | 2026-10 | 263 | 1450 | 1 | 1 |
 | 2026-09 | 0 | 0 |   |   |
@@ -28,7 +28,8 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 
 | Day | Page views | Visitors | Downloads | Downloaders | Stars | Forks |
 |---|---|---|---|---|---|---|
-| 2026-12-28 |   |   |   |   | 2 | 2 |
+| 2026-12-29 |   |   |   |   | 2 | 2 |
+| 2026-12-28 | 0 | 0 | 15 | 10 | 2 | 2 |
 | 2026-12-27 | 1 | 1 | 14 | 10 | 2 | 2 |
 | 2026-12-26 | 0 | 0 | 13 | 9 | 2 | 2 |
 | 2026-12-25 | 0 | 0 | 1 | 1 | 2 | 2 |
@@ -57,7 +58,6 @@ Downloads count `git clone` only. "Download ZIP" isn't counted by GitHub. Daily 
 | 2026-12-02 | 0 | 0 | 10 | 6 | 1 | 1 |
 | 2026-12-01 | 0 | 0 | 3 | 2 |   |   |
 | 2026-11-30 | 0 | 0 | 23 | 13 | 1 | 1 |
-| 2026-11-29 | 0 | 0 | 3 | 3 | 1 | 1 |
 
 ## Where visitors came from (last 14 days)
 
